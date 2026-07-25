@@ -1,0 +1,21 @@
+version = "1.0"
+
+[metadata]
+author_name = "anagani mohana venkata krishna"
+author_email = "anaganimvk07@gmail.com"
+difficulty = "hard"
+category = "software_engineering"
+tags = ["go", "concurrency", "race-condition", "debugging", "performance"]
+difficulty_explanation = "Requires diagnosing two related but distinct data races in a Go connection pool (an unsynchronized slice/counter race and a dependent boolean-flag race on a shared connection object), fixing them with a synchronization scheme scoped narrowly enough to preserve a disclosed throughput requirement, and validating the fix with the race detector across repeated, scheduling-varied runs rather than through static code reading alone."
+
+[agent]
+timeout_sec = 7200.0
+
+[verifier]
+timeout_sec = 2400.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 4
+memory_mb = 4096
+storage_mb = 10240
